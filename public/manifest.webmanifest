@@ -1,0 +1,27 @@
+{
+  "name": "THARIQ ZIYAD – Football Hero 3D",
+  "short_name": "TZ Hero 3D",
+  "description": "Permainan bola sepak 3D web untuk 1–4 pemain bersama Thariq Ziyad, Hiraki dan Anas.",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07110d",
+  "theme_color": "#07110d",
+  "categories": ["games", "sports"],
+  "icons": [
+    {
+      "src": "./images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
